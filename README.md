@@ -2,7 +2,7 @@
 
 **Daily:** Linux · Networking · WireGuard/VPN · Zabbix · MikroTik RouterOS · Bash · Git
 
-**Currently learning:** Docker · Python (automation) · Proxmox · self-hosting · CI/CD
+**Hands-on experience:** Terraform · Ansible · SOPS · GitHub Actions · Nginx · Plesk · MySQL · Python
 
 ### // shipped
 
