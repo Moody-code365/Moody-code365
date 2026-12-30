@@ -1,12 +1,3 @@
-``` moody@technopriest.net ──────────────────────────────────
-  role     sysadmin  →  devops, in progress
-  shift    nights · 17:00–02:00 · Almaty
-  method   I learn by building a real homelab, not tutorials
-  creed    no fabrication · real data or an honest "offline"
-  host     https://technopriest.net
-──────────────────────────────────────────────────────
-```
-
 ### // stack
 
 **Daily:** Linux · Networking · WireGuard/VPN · Zabbix · MikroTik RouterOS · Bash · Git
